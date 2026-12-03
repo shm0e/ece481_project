@@ -1,0 +1,7 @@
+memory_initialization_radix=16;
+memory_initialization_vector=
+A5, 3C, F0, 0F,
+81, 42, 24, 18,
+11, 22, 44, 88,
+55, AA, 00, FF;
+
